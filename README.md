@@ -9,7 +9,7 @@ Les pages sont générées depuis le dépôt de l'app (`docs/publication/confide
 node scripts/site-public.mjs ../nizam-site
 ```
 
-Adresses (une fois publié) :
+Adresses :
 
 - https://lakhal-younes.github.io/nizam-site/
 - https://lakhal-younes.github.io/nizam-site/fr/confidentialite/ · /en/privacy/ · /ar/privacy/
